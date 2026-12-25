@@ -1,5 +1,18 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>전기요금·가전제품 전기세 계산기 | 생활 계산기 연구소</title><meta name="description" content="주택용 저압·고압 누진제 전기요금과 전기장판, 에어컨, 히터 등 가전제품 추가 전기료를 무료로 계산하세요."><style>
-*{box-sizing:border-box}body{margin:0;background:#f0f5f7;color:#173443;font:16px/1.65 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:20px}header,section{border-radius:18px;padding:24px;margin-bottom:18px;background:white;border:1px solid #dce7eb}header{background:#153b52;color:white}h1{font-size:clamp(25px,5vw,36px);line-height:1.3;margin:8px 0}h2{font-size:21px;margin:0 0 15px}p{margin:8px 0}label{display:block;font-weight:650;margin:12px 0 4px}input,select,button{font:inherit;border:1px solid #aabfc8;border-radius:8px;padding:10px;width:100%;background:white;color:#173443}button{cursor:pointer;background:#14736b;color:white;border:0;font-weight:bold;margin-top:12px}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d29b4b} .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.result{background:#e8f5f1;border-radius:12px;padding:18px;margin-top:16px}.big{font-size:clamp(25px,5vw,36px);font-weight:800;color:#12665e;overflow-wrap:anywhere}small,.muted{color:#526975}header small{color:#c5e3e8}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:8px 4px;border-bottom:1px solid #dce7eb;text-align:right}td:first-child,th:first-child{text-align:left}a{color:#11675f}details{margin-top:15px}summary{cursor:pointer;font-weight:bold}.error{color:#a12626}footer{text-align:center;padding:10px}@media(max-width:520px){main{padding:10px}header,section{padding:17px}.grid{gap:8px}} </style></head><body><main><header><small>SMART LIFE TOOLS · 생활 계산기 연구소</small><h1>전기요금·가전제품 전기세 계산기</h1><p>우리 집 전기요금과 가전제품을 더 사용할 때 늘어나는 비용을 확인하세요.</p><small>2026년 4분기 요율 기준 · 무료 · 입력값 외부 전송 없음</small></header>
+*{box-sizing:border-box}body{margin:0;background:#f0f5f7;color:#173443;font:16px/1.65 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:20px}header,section{border-radius:18px;padding:24px;margin-bottom:18px;background:white;border:1px solid #dce7eb}header{background:#153b52;color:white}h1{font-size:clamp(25px,5vw,36px);line-height:1.3;margin:8px 0}h2{font-size:21px;margin:0 0 15px}p{margin:8px 0}label{display:block;font-weight:650;margin:12px 0 4px}input,select,button{font:inherit;border:1px solid #aabfc8;border-radius:8px;padding:10px;width:100%;background:white;color:#173443}button{cursor:pointer;background:#14736b;color:white;border:0;font-weight:bold;margin-top:12px}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d29b4b} .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.result{background:#e8f5f1;border-radius:12px;padding:18px;margin-top:16px}.big{font-size:clamp(25px,5vw,36px);font-weight:800;color:#12665e;overflow-wrap:anywhere}small,.muted{color:#526975}header small{color:#c5e3e8}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:8px 4px;border-bottom:1px solid #dce7eb;text-align:right}td:first-child,th:first-child{text-align:left}a{color:#11675f}details{margin-top:15px}summary{cursor:pointer;font-weight:bold}.error{color:#a12626}footer{text-align:center;padding:10px}@media(max-width:520px){main{padding:10px}header,section{padding:17px}.grid{gap:8px}} </style><style id="sl-ga4-css">
+#sl-ga4-panel {position:fixed;z-index:2147483000;bottom:16px;right:16px;width:min(420px,calc(100vw - 32px));box-sizing:border-box;padding:18px;background:#fff;color:#203646;border:1px solid #c6d4db;border-radius:12px;box-shadow:0 4px 24px #14394e26;font:14px/1.55 system-ui,sans-serif;text-align:left}
+#sl-ga4-panel[hidden]{display:none!important}
+#sl-ga4-panel p{margin:8px 0 12px;color:#405763;font:inherit}
+#sl-ga4-panel strong{font-size:16px}
+#sl-ga4-panel a{color:#17676b;text-decoration:underline}
+#sl-ga4-panel button,#sl-ga4-settings{cursor:pointer;font:inherit;border:1px solid #b9cbd0;border-radius:8px;background:#fff;color:#14394e;padding:9px 14px;min-height:38px;width:auto;max-width:100%;margin:0;box-sizing:border-box}
+#sl-ga4-panel button#sl-ga4-yes{background:#146b70;color:white;border-color:#146b70}
+#sl-ga4-buttons{display:flex;gap:8px;flex-wrap:wrap}
+#sl-ga4-settings-wrap{text-align:center;padding:10px 16px 24px}
+#sl-ga4-settings{font-size:12px}
+@media print{#sl-ga4-panel,#sl-ga4-settings-wrap{display:none!important}}
+</style>
+</head><body><main><header><small>SMART LIFE TOOLS · 생활 계산기 연구소</small><h1>전기요금·가전제품 전기세 계산기</h1><p>우리 집 전기요금과 가전제품을 더 사용할 때 늘어나는 비용을 확인하세요.</p><small>2026년 4분기 요율 기준 · 무료 · 입력값 외부 전송 없음</small></header>
 <section><h2>1. 우리 집 월 전기요금</h2><div class="grid"><div><label for="voltage">계약 종류</label><select id="voltage"><option value="low">주택용 저압</option><option value="high">주택용 고압</option></select></div><div><label for="month">사용 월</label><select id="month"></select></div></div><label for="usage">기존 월 사용량 (kWh)</label><input id="usage" type="number" min="0" max="100000" step="0.1" value="350"><details><summary>요금 단가 설정 (변경 시 직접 수정)</summary><div class="grid"><div><label for="climate">기후환경 (원/kWh)</label><input id="climate" type="number" min="0" max="100" step="0.1" value="9"></div><div><label for="fuel">연료비 조정 (원/kWh)</label><input id="fuel" type="number" min="-5" max="5" step="0.1" value="5"></div></div><label for="fund">전력산업기반기금 (%)</label><input id="fund" type="number" min="0" max="100" step="0.1" value="2.7"></details><div class="result" aria-live="polite"><div>예상 월 전기요금</div><div class="big" id="bill"></div><p id="tier"></p></div><table><tbody id="breakdown"></tbody></table></section>
 <section><h2>2. 가전제품 추가 전기료</h2><label for="device">가전제품 선택 (예시 소비전력)</label><select id="device"><option value="100">전기장판 100W</option><option value="1500">전기히터 1,500W</option><option value="1000">에어컨 1,000W</option><option value="50">선풍기 50W</option><option value="100">TV 100W</option><option value="300">제습기 300W</option><option value="500">세탁기 500W</option><option value="2000">건조기 2,000W</option><option value="0">직접 입력</option></select><div class="grid"><div><label for="power">평균 소비전력 (W)</label><input id="power" type="number" min="0" max="100000" value="100"></div><div><label for="hours">하루 사용시간</label><input id="hours" type="number" min="0" max="24" step="0.1" value="8"></div><div><label for="days">월 사용일수</label><input id="days" type="number" min="0" max="31" value="30"></div><div><label for="count">제품 대수</label><input id="count" type="number" min="1" max="100" value="1"></div></div><p class="muted">소비전력은 예시입니다. 실제 평균 소비전력 또는 에너지 측정값을 입력하세요. 냉장고·인버터 제품은 정격출력과 실제 소비량이 다릅니다.</p><div class="result" aria-live="polite"><div>월 예상 추가 전기료</div><div class="big" id="extra"></div><table><tbody id="comparison"></tbody></table></div><p>추가 요금은 기존 사용량에 제품 사용량을 더한 뒤 두 청구액의 차이로 계산합니다. 누진 구간 변경까지 반영합니다.</p><button id="copy">계산 결과 복사</button><button id="reset" style="background:#526975">초기화</button><p id="status" role="status"></p></section>
 <section><h2>3. 계산 기준과 주의사항</h2><p>7~8월은 300·450kWh, 나머지 월은 200·400kWh를 누진 경계로 적용합니다. 7~8월 및 12~2월 1,000kWh 초과분은 슈퍼유저 단가를 적용합니다.</p><p>부가가치세 10%, 기후환경요금 9원/kWh, 2026년 4분기 연료비조정단가 +5원/kWh, 전력산업기반기금 2.7%를 기본 적용합니다. 다른 분기에는 단가를 확인해 수정하세요.</p><p>일반적인 주택용 월 전체 사용량 기준의 추정치입니다. 복지할인, 다자녀 할인, 저사용량 특례, 검침기간 계절 일할계산, 아파트 공동전기료, TV수신료, 태양광 상계, 별도 전기차 충전계약은 제외합니다. 실제 고지서와 차이가 날 수 있습니다.</p><p><a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/D/C/CYDCHP00401.jsp?menuCd=FN020402010401">한국전력 공식 월간 전기요금표</a> · <a href="https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&amp;boardNo=2759">2026년 4분기 연료비 공지</a> · <a href="https://online.kepco.co.kr/">한전ON</a></p></section><footer><a href="https://hoonkj.github.io/smart-life-tools/">전체 무료 계산기</a> · <a href="https://blog.naver.com/life50lab">50대 생활비 연구소</a> · <a href="https://dailydevicefix.com/">생활기기 해결노트</a></footer></main><script>
@@ -9,4 +22,65 @@ function bill(k,v,m,c,f,g){const summer=m===7||m===8;const superSeason=summer||[
 function rows(id,data){$(id).innerHTML=data.map(([a,b])=>'<tr><td>'+a+'</td><td>'+b+'</td></tr>').join('')}
 function update(){const ids=['usage','climate','fuel','fund','power','hours','days','count'];if(ids.some(id=>$(id).value===''||!$(id).checkValidity())){ $('bill').textContent='입력값 확인';$('extra').textContent='입력값 확인';$('tier').textContent='';$('breakdown').innerHTML='';$('comparison').innerHTML='';$('copy').disabled=true;return;}const [k,c,f,g,p,h,d,q]=ids.map(id=>Number($(id).value));const v=$('voltage').value,m=Number($('month').value);const use=p/1000*h*d*q;const before=bill(k,v,m,c,f,g),after=bill(k+use,v,m,c,f,g);$('bill').textContent=fmt(before.total);$('tier').textContent='누진 '+before.tier+'단계'+(([1,2,7,8,12].includes(m)&&k>1000)?' · 슈퍼유저 적용':'');rows('breakdown',[['기본요금',fmt(before.base)],['전력량요금',fmt(before.energy)],['기후환경요금',fmt(before.climate)],['연료비조정요금',fmt(before.fuel)],['부가가치세',fmt(before.vat)],['전력산업기반기금',fmt(before.fund)]]);$('extra').textContent=fmt(after.total-before.total);rows('comparison',[['제품 월 사용량',kfmt(use)],['사용 전 요금',fmt(before.total)],['사용 후 총 사용량',kfmt(k+use)],['사용 후 요금',fmt(after.total)],['누진 단계 변화',before.tier+' → '+after.tier]]);$('copy').disabled=false;}
 $('device').addEventListener('change',()=>{$('power').value=$('device').value;update()});document.querySelectorAll('input,select').forEach(el=>el.addEventListener('input',update));$('reset').onclick=()=>{const defaults={voltage:'low',month:12,usage:350,climate:9,fuel:5,fund:2.7,device:100,power:100,hours:8,days:30,count:1};Object.entries(defaults).forEach(([k,v])=>$(k).value=v);$('status').textContent='';update()};$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('기존 예상 전기요금 '+$('bill').textContent+' / 가전제품 추가 전기료 '+$('extra').textContent+'\nhttps://hoonkj.github.io/electricity-calculator/');$('status').textContent='복사했습니다.'}catch(e){$('status').textContent='복사할 수 없습니다. 결과를 직접 선택해 복사하세요.'}};update();
-</script></body></html>
+</script><div id="sl-ga4-settings-wrap"><button id="sl-ga4-settings" type="button">방문 통계 설정 변경</button></div>
+<div id="sl-ga4-panel" role="region" aria-labelledby="sl-ga4-title" hidden>
+<strong id="sl-ga4-title">방문 통계 수집 안내</strong>
+<p>사이트 개선을 위해 Google Analytics 방문 통계를 사용할 수 있습니다. 동의는 선택이며, 계산기에 입력한 값이나 계산 결과는 보내지 않습니다. 쿠키 및 기기·브라우저 정보 등은 Google에서 처리될 수 있습니다. 동의 후에도 언제든 설정에서 거부할 수 있습니다. <a href="https://policies.google.com/technologies/partner-sites?hl=ko" target="_blank" rel="noopener noreferrer">Google의 데이터 사용 안내</a></p>
+<div id="sl-ga4-buttons"><button id="sl-ga4-yes" type="button">통계 수집 동의</button><button id="sl-ga4-no" type="button">동의하지 않음</button></div>
+</div>
+<script id="sl-ga4-script">
+(function(){
+'use strict';
+const id='G-GMFG57W4MH', key='smart-life-tools-analytics-v1';
+const page="https://hoonkj.github.io/electricity-calculator/", title="전기요금·가전제품 전기세 계산기 | 생활 계산기 연구소";
+const panel=document.getElementById('sl-ga4-panel');
+let started=false;
+function read(){try{return localStorage.getItem(key)}catch(e){return null}}
+function save(choice){try{localStorage.setItem(key,choice)}catch(e){}}
+function sanitizedPage(){
+ const url=new URL(page), query=new URLSearchParams(location.search);
+ const allowed={utm_source:['threads','naver','instagram','google','producthunt','reddit','hackernews','chatgpt'],utm_medium:['social','blog','organic','referral'],utm_campaign:['portal','launch']};
+ for(const name of Object.keys(allowed)){
+  const value=query.get(name);
+  if(allowed[name].includes(value))url.searchParams.set(name,value);
+ }
+ return url.href;
+}
+function sanitizedReferrer(){
+ try{const ref=new URL(document.referrer);return ['https:','http:'].includes(ref.protocol)?ref.origin+'/':''}catch(e){return ''}
+}
+function start(){
+ if(started)return;
+ started=true;
+ window['ga-disable-'+id]=false;
+ window.dataLayer=window.dataLayer||[];
+ function gtag(){window.dataLayer.push(arguments)}
+ gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+ gtag('js',new Date());
+ gtag('config',id,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:sanitizedPage(),page_referrer:sanitizedReferrer(),page_title:title});
+ gtag('event','page_view',{page_location:sanitizedPage(),page_referrer:sanitizedReferrer(),page_title:title,send_to:id});
+ const tag=document.createElement('script');tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(tag);
+}
+function setChoice(choice){
+ save(choice);
+ panel.hidden=true;
+ if(choice==='yes'){start();return}
+ window['ga-disable-'+id]=true;
+ if(started)location.reload();
+}
+const choice=read();
+window['ga-disable-'+id]=choice!=='yes';
+if(choice==='yes')start();
+else if(choice!=='no')panel.hidden=false;
+document.getElementById('sl-ga4-yes').addEventListener('click',()=>setChoice('yes'));
+document.getElementById('sl-ga4-no').addEventListener('click',()=>setChoice('no'));
+document.getElementById('sl-ga4-settings').addEventListener('click',()=>{panel.hidden=false;document.getElementById('sl-ga4-yes').focus()});
+window.addEventListener('storage',e=>{
+ if(e.key!==key&&e.key!==null)return;
+ const choice=read();
+ if(choice==='yes'){panel.hidden=true;start()}
+ else{window['ga-disable-'+id]=true;if(started)location.reload();else panel.hidden=choice==='no'}
+});
+})();
+</script>
+</body></html>
